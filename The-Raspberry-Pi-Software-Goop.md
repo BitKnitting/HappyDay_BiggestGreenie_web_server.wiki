@@ -2,4 +2,4 @@ The Raspberry Pi's job is to act as our prototype's web server.  After buying th
 
 We then set up an Atom/sshfs IDE(ishy) environment.  We're developing on a Mac.  To get sshfs working, we first installed [Fuse](https://osxfuse.github.io/).
 
-We wanted to program the server side in Python.  Thus, the glue that binds the HTML/CSS with the backend (Python) code is Flask
+We wanted to program the server side in Python.  The glue that binds the HTML/CSS with the backend (Python) code is [Flask](http://flask.pocoo.org/).
