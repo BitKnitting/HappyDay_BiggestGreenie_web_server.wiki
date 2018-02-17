@@ -1,4 +1,4 @@
-Everything in this effort is done with the intent of saving energy.  We were wasting 45% of our home energy use.  Rather than waste, we need only use what is useful.  Our hope is this effort will help others use only what is useful.
+Everything in this effort is done with the intent of conserving home energy use.  We found we could use 45% less energy with little change to our lifestyle once we understood how we were using - and wasting - electricity.  Rather than waste, we are practicing using only what is useful.  Our hope is you will join us.
 
 [The Biggest Greenie Web Site](https://happyday.pagekite.me/) is the server side of "The Biggest Greenie Challenge."
 The Biggest Greenie Challenge gets you monitoring your electricity use in your home and compete with others to see who can conserve the most energy.  The experience includes these technologies:
