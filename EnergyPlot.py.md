@@ -1,0 +1,1 @@
+The code in EnergyPlot.py returns the energy readings from the peewee ORM / EnergyMonitor.db. 
