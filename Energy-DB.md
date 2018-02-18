@@ -27,8 +27,7 @@ We used the jQuery AJAX method to get data to the web client. The code is in rea
       });
 ```
 We haven't used Ajax before. [The Postman tool](https://www.getpostman.com/) is a very sweet way to understand and debug ajax <-> Flask interactions.  The JQuery settings variable is discussed [here](http://api.jquery.com/jquery.ajax/#jQuery-ajax-settings).
-
-##FLASK
+## FLASK
 The request is routed to the /readings route by Flask.  The Flask app file is [BiggestGreenie.py](https://github.com/BitKnitting/HappyDay_BiggestGreenie_web_server/blob/master/BiggestGreenie.py).
 
 ### Yuckiness
