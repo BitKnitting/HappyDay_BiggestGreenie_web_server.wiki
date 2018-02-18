@@ -7,3 +7,5 @@ def getData():
     plot_date = request.get_json()
     if (plot_date['dateUnit'] == 'DAY'):
 ```
+Source code is useful prior to setting up as a stop/start service with systemd.
+* Error logging
