@@ -6,7 +6,9 @@ biggestgreenie_flask.service                                                 loa
 biggestgreenie_pagekite.service                                                                 loaded active running   The Biggest Greenie PAGEKITE Service 
 ```
 * [biggestgreenie_flask.service](https://github.com/BitKnitting/HappyDay_BiggestGreenie_web_server/blob/master/systemd%20files/biggestgreenie_flask.service) 
-* [biggestgreenie_pagekite.service](https://github.com/BitKnitting/HappyDay_BiggestGreenie_web_server/blob/master/systemd%20files/biggestgreenie_pagekite.service)
+* [biggestgreenie_pagekite.service](https://github.com/BitKnitting/HappyDay_BiggestGreenie_web_server/blob/master/systemd%20files/biggestgreenie_pagekite.service)  
+  
+It is useful to look at the log files when the services doesn't act as expected.  In this example, we got 404's when trying to access the game.html and about.html pages.
 ```
  $ systemctl status biggestgreenie_flask.service
 ● biggestgreenie_flask.service - The Biggest FLASK Greenie Service
