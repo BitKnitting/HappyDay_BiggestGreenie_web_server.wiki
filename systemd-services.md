@@ -1,3 +1,4 @@
+We use systemd to manage the services running on the Raspberry Pi.  There are two services.  One for the Flask goo and one for the pagekite goo.
 * [Intro to systemd video](https://youtu.be/AtEqbYTLHfs?t=147).  
 * [Article on how to autorun service using systemd](https://www.raspberrypi-spy.co.uk/2015/10/how-to-autorun-a-python-script-on-boot-using-systemd/).
 # Autorun
