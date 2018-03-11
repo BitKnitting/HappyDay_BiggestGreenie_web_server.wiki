@@ -1,5 +1,5 @@
-* We found [this video](https://youtu.be/AtEqbYTLHfs?t=147) to be useful if you are not familiar with systemd.  
-* [Article on how to autorun service using systemd](https://www.raspberrypi-spy.co.uk/2015/10/how-to-autorun-a-python-script-on-boot-using-systemd/)
+* [Intro to systemd video](https://youtu.be/AtEqbYTLHfs?t=147).  
+* [Article on how to autorun service using systemd](https://www.raspberrypi-spy.co.uk/2015/10/how-to-autorun-a-python-script-on-boot-using-systemd/).
 ```  
 pi@greenie:~ $ systemctl list-units | grep biggest
 biggestgreenie_flask.service                                                 loaded active running   The Biggest FLASK Greenie Service                                                        
