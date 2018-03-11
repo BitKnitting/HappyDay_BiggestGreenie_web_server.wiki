@@ -1,6 +1,7 @@
 * [Intro to systemd video](https://youtu.be/AtEqbYTLHfs?t=147).  
 * [Article on how to autorun service using systemd](https://www.raspberrypi-spy.co.uk/2015/10/how-to-autorun-a-python-script-on-boot-using-systemd/).
 ```  
+# Autorun
 pi@greenie:~ $ systemctl list-units | grep biggest
 biggestgreenie_flask.service                                                 loaded active running   The Biggest FLASK Greenie Service                                                        
 biggestgreenie_pagekite.service                                                                 loaded active running   The Biggest Greenie PAGEKITE Service 
@@ -29,3 +30,4 @@ Mar 11 06:36:41 greenie python3[460]: 127.0.0.1 - - [11/Mar/2018 06:36:41] "GET 
 Mar 11 06:36:50 greenie python3[460]: 127.0.0.1 - - [11/Mar/2018 06:36:50] "GET /game.html HTTP/1.1" 404 -
 Mar 11 06:37:17 greenie python3[460]: 127.0.0.1 - - [11/Mar/2018 06:37:17] "GET /about.html HTTP/1.1" 404 -
 ```
+# Manually Running
