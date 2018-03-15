@@ -20,4 +20,4 @@ $ which npm
 * Install Gulp globally: ```$ npm install -g gulp```
 * Create the [gulp.js](https://github.com/BitKnitting/HappyDay_BiggestGreenie_web_server/blob/master/gulpfile.js) file in your editor (we use Atom).
   
-
+Now create and run gulp tasks...
