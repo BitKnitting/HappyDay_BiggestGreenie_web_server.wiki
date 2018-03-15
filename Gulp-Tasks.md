@@ -1,5 +1,5 @@
 We use Gulp to automate areas of our workflow.  We are new to Gulp.  
-#Setting Up Gulp
+# Setting Up Gulp
 Gulp is a Node.js technology.  
 * Install node
   * check if node is already installed
