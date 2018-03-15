@@ -1,5 +1,5 @@
 We use Gulp to automate areas of our workflow.  We are new to Gulp.  
-#Installing Gulp
+#Setting Up Gulp
 Gulp is a Node.js technology.  
 * Install node
   * check if node is already installed
@@ -16,6 +16,7 @@ $ which npm
 * Create a package.json file that lists the project's Node dependencies.
   * Make sure you are in the project folder
   * Run the command: ```$ npm init```
-* Install Gulp into the project folder ```npm nstall gump --save-dev```
+* Install Gulp into the project's development dependencies: ```$ npm nstall gulp --save-dev```
+* Install Gulp globally: ```$ npm install -g gulp```
   
 
