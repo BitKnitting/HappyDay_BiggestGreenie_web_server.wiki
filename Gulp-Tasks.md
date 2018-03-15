@@ -15,5 +15,7 @@ $ which npm
 ```
 * Create a package.json file that lists the project's Node dependencies.
   * Make sure you are in the project folder
-  * ```$ npm init```
+  * Run the command: ```$ npm init```
+* Install Gulp into the project folder ```npm nstall gump --save-dev```
+  
 
