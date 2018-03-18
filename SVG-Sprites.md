@@ -8,6 +8,13 @@ We use the gulp-inject plug-in to inject the SVG into the html file.  Here is ou
 </div>
 ```  
 display:none eliminates the injected SVG from adding blank lines to the web page.
+NOTE: layout.html did not display the logo correctly when display:none was added.  The section for injecting HTML in layout.html is without the style:
+```
+<div class="svg-master">
+  <!-- inject:svg -->
+  <!-- endinject -->
+</div>
+```
   
 ```
 gulp.task('svgstore', function() {
